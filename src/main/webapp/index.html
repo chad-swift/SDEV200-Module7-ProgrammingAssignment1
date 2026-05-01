@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<head>
+  <title>HTML - Hello World</title>
+</head>
+<body>
+Calculate Loan
+<!-- my form --->
+<form action = "CalculateLoan"
+      method = "get">
+  <p>
+    <!-- label --->
+    <label>Loan Amount</label>
+    <!-- number field --->
+    <input type="number" name="loanAmount" size="20"/>
+    <br>
+    <!-- number field but this one needs setp to be set to .01 to accept two decimal points --->
+    <label>Annual Interest Rate</label>
+    <input type="number" name="interestRate" size="20" step="0.01"/>
+    <br>
+    <!-- number field --->
+    <label> Number of Years</label>
+    <input type="number" name="numberOfYears" size="20"/>
+    <br>
+
+    <!-- submit and reset buttons --->
+    <input type="submit" value="Compute Loan Payment"/>
+    <input type="reset" value="Reset" size/>
+  </p>
+</form>
+</body>
